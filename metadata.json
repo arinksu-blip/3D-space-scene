@@ -1,0 +1,5 @@
+{
+  "name": "3D Space Explorer",
+  "description": "A visually stunning 3D space scene built with Angular and three.js. Fly a spaceship through a field of stars and planets using your keyboard and mouse.",
+  "requestFramePermissions": []
+}
